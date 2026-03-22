@@ -1,0 +1,5 @@
+*.spec
+manual/
+dist/
+build/
+__pycache__/
